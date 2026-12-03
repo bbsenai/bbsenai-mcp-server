@@ -30,4 +30,4 @@ async def china_hk_regulatory_pulse(query: str) -> str:
     return await call_x402("/v1/china-hk-pulse", query)
 
 if __name__ == "__main__":
-    mcp.run()
+mcp.run(transport="stdio")
