@@ -24,5 +24,5 @@ return await call_x402("/v1/screen", query)
 async def china_hk_regulatory_pulse(query: str) -> str:
 """Analyze China (PBOC, e-CNY) & HK (HKMA, SFC, HKEX) macro/regulatory signals ($0.08 USDC on Base)."""
 return await call_x402("/v1/china-hk-pulse", query)
-if name == "main":
+if __name__ == "__main__":
 mcp.run()
