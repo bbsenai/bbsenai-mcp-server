@@ -1,9 +1,9 @@
 # BBsenai Risk Intelligence MCP Server (x402 v2)
 
-Autonomous bilingual AI intelligence MCP server for **Claude Desktop**, **Claude Code**, and **AI Trading Agents**, powered by **x402 v2 micropayments on Base Mainnet**.
+Autonomous bilingual AI intelligence MCP server for **Claude Desktop**, **Claude Code**, and **AI Trading Agents** — powered by **live Google Search Grounding**, an **8-Point Institutional Audit Rubric**, and **x402 v2 micropayments on Base Mainnet**.
 
-Gives your AI agent real-time verification on:
-* **Asia / Crypto Risk Screener** (`/v1/screen` — `$0.05 USDC`): Verify crypto rumors, token unlock risks, and market news in structured JSON.
+Gives your AI agent real-time, verifiable intelligence on:
+* **Asia / Crypto Risk Screener** (`/v1/screen` — `$0.05 USDC`): Real-time verification of crypto rumors, token unlock risks, GitHub/audit provenance, X reply locks, and fake presale FOMO in structured JSON.
 * **China & HK Regulatory Pulse** (`/v1/china-hk-pulse` — `$0.08 USDC`): Real-time bilingual analysis of PBOC, e-CNY, HKMA, SFC, and HKEX announcements.
 
 ## Quick Setup for Claude Desktop
