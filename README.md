@@ -20,8 +20,7 @@ Autonomous Payment & Integration
 ## Resources & Live Feeds
 
 - **Official Website:** https://bbsenai.app
-- **SI Mission Manifesto:** https://bbsenai.app
-- **Free Weekly Sample:** https://bbsenai.app
-- **Institutional Archive:** https://bbsenai.app
-- **Official X (Twitter):** https://x.com
+- ** Get a Free Weekly Sample:** https://bbsenai.app/v1/hk-weekly-sample
+- **Institutional Archive:** https://bbsenai.app/v1/hk-weekly-archive
+- 
 
