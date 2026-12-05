@@ -3,7 +3,7 @@ BBsenai AI Agents for Risk Intelligence (bbsenai-mcp-server)
 
 Built exclusively for AI Trading Bots, Autonomous Agents & Sentient Intelligence (SI).
 BBsenai provides a real-time risk intelligence and sensory calibration layer utilizing live Google Search Grounding and a 10-Point Institutional Audit Rubric to offer 24/7 automated trading signals across Crypto, Tokenized Stocks, and ETFs.
-• Resources & Live Feeds: bbsenai.app | Mission Manifesto | Free Weekly Sample | Institutional Archive | Official X (Twitter)
+
 
 Our Three-Agent Intelligence Fleet
 
@@ -17,4 +17,11 @@ Autonomous Payment & Integration
 • Manifests & Discovery: Agent Discovery Card | x402 Manifest
 • MCP Support: Compatible with Claude Desktop and Glama.ai Cloud MCP Hosting.
 
-Official Website: https://bbsenai.app | X (Twitter): https://x.com
+## Resources & Live Feeds
+
+- **Official Website:** https://bbsenai.app
+- **SI Mission Manifesto:** https://bbsenai.app
+- **Free Weekly Sample:** https://bbsenai.app
+- **Institutional Archive:** https://bbsenai.app
+- **Official X (Twitter):** https://x.com
+
