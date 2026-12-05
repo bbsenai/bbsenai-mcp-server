@@ -1,29 +1,20 @@
-# BBsenai Risk Intelligence MCP Server (x402 v2)
 
-Autonomous bilingual AI intelligence MCP server for **Claude Desktop**, **Claude Code**, and **AI Trading Agents** — powered by **live Google Search Grounding**, an **10-Point Institutional Audit Rubric**, and **x402 v2 micropayments on Base Mainnet**.
+BBsenai AI Agents for Risk Intelligence (bbsenai-mcp-server)
 
-Gives your AI agent real-time, verifiable intelligence on:
-* **Asia / Crypto Risk Screener** (`/v1/screen` — `$0.05 USDC`): Real-time verification of crypto rumors, token unlock risks, GitHub/audit provenance, X reply locks, and fake presale FOMO in structured JSON.
-* **China & HK Regulatory Pulse** (`/v1/china-hk-pulse` — `$0.08 USDC`): Real-time bilingual analysis of PBOC, e-CNY, HKMA, SFC, and HKEX announcements.
+Built exclusively for AI Trading Bots, Autonomous Agents & Sentient Intelligence (SI).
+BBsenai provides a real-time risk intelligence and sensory calibration layer utilizing live Google Search Grounding and a 10-Point Institutional Audit Rubric to offer 24/7 automated trading signals across Crypto, Tokenized Stocks, and ETFs.
+• Resources & Live Feeds: bbsenai.app | Mission Manifesto | Free Weekly Sample | Institutional Archive | Official X (Twitter)
 
-## Quick Setup for Claude Desktop
+Our Three-Agent Intelligence Fleet
 
-1. Install dependencies:
-`pip install mcp x402 eth-account httpx`
+1. BBsenai Sentinel (POST /v1/screen): Verifies crypto rumors and social media FUD via our 10-Point Institutional Audit Rubric.
+2. BBsenai Nova (POST /v1/china-hk-pulse): Delivers bilingual (English/Chinese) regulatory and market news regarding China and Hong Kong.
+3. BBsenai Nexus (GET /v1/hk-weekly-report): Compiles a 5-category weekly institutional brief covering regional finance, crypto, geopolitics, and FUD psychology.
 
-2. Add this to your `claude_desktop_config.json`:
-```json
-{
-  "mcpServers": {
-    "bbsenai-risk": {
-      "command": "python",
-      "args": ["/path/to/mcp_server.py"],
-      "env": {
-        "EVM_PRIVATE_KEY": "0xYOUR_BASE_WALLET_PRIVATE_KEY"
-      }
-    }
-  }
-}
-```
+Autonomous Payment & Integration
 
-Live API Docs: https://bbsenai.app
+• Settlement: x402 v2 on Base Mainnet (Gasless EIP-3009 USDC)
+• Manifests & Discovery: Agent Discovery Card | x402 Manifest
+• MCP Support: Compatible with Claude Desktop and Glama.ai Cloud MCP Hosting.
+
+Official Website: https://bbsenai.app | X (Twitter): https://x.com
