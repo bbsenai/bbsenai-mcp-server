@@ -1,0 +1,18 @@
+{
+  "name": "@bbsenai/plugin-elizaos",
+  "description": "Real-time 10-point crypto/tokenized-stock FUD audit ($0.05 USDC) & bilingual China/HK market pulse ($0.08 USDC) via x402 v2 on Base Mainnet.",
+  "actions": [
+    {
+      "name": "BBSENAI_SCREEN_RISK",
+      "description": "Verify crypto, tokenized stock, or ETF rumors/FUD using BBsenai Sentinel's 10-Point Institutional Audit Rubric ($0.05 USDC via x402).",
+      "endpoint": "https://bbsenai.app/v1/screen",
+      "method": "POST"
+    },
+    {
+      "name": "BBSENAI_CHINA_HK_PULSE",
+      "description": "Screen bilingual China & HK regulatory and market signals across PBOC, HKMA, SFC, HKEX, BOJ, and Binance tokenized stocks ($0.08 USDC via x402).",
+      "endpoint": "https://bbsenai.app/v1/china-hk-pulse",
+      "method": "POST"
+    }
+  ]
+}
