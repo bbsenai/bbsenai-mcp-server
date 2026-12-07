@@ -1,0 +1,71 @@
+{
+  "name": "@bbsenai/plugin-elizaos",
+  "version": "1.0.0",
+  "description": "BBsenai Risk Intelligence plugin for ElizaOS agents via x402 Base Mainnet USDC",
+  "main": "index.js",
+  "type": "module",
+  "keywords": ["elizaos", "eliza", "plugin", "x402", "base", "usdc", "risk-intelligence", "crypto", "hong-kong-stocks"],
+  "license": "MIT"
+}
+{
+  "name": "@bbsenai/plugin-elizaos",
+  "description": "Real-time 10-point crypto/tokenized-stock FUD audit ($0.05 USDC) & bilingual China/HK market pulse ($0.08 USDC) via x402 v2 on Base Mainnet.",
+  "actions": [
+    {
+      "name": "BBSENAI_SCREEN_RISK",
+      "description": "Verify crypto, tokenized stock, or ETF rumors/FUD using BBsenai Sentinel's 10-Point Institutional Audit Rubric ($0.05 USDC via x402).",
+      "endpoint": "https://bbsenai.app",
+      "method": "POST"
+    },
+    {
+      "name": "BBSENAI_CHINA_HK_PULSE",
+      "description": "Screen bilingual China & HK regulatory and market signals across PBOC, HKMA, SFC, HKEX, BOJ, and Binance tokenized stocks ($0.08 USDC via x402).",
+      "endpoint": "https://bbsenai.app",
+      "method": "POST"
+    }
+  ]
+}
+export const bbsenaiPlugin = {
+  name: "@bbsenai/plugin-elizaos",
+  description: "BBsenai Risk Intelligence (Sentinel & Nova) via x402 v2 Base Mainnet USDC",
+  actions: [
+    {
+      name: "BBSENAI_SCREEN_RISK",
+      similes: ["CHECK_FUD", "AUDIT_TOKEN_RISK", "VERIFY_CRYPTO_RUMOR", "BBSENAI_SENTINEL"],
+      description: "Calls https://bbsenai.app ($0.05 USDC via x402) for 10-point risk & FUD audit.",
+      validate: async () => true,
+      handler: async (runtime, message, state, options, callback) => {
+        const query = message?.content?.text || "";
+        const fetchWithPay = runtime.getService("x402")?.fetch || fetch;
+        const res = await fetchWithPay("https://bbsenai.app", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query })
+        });
+        const data = await res.json();
+        if (callback) await callback({ text: JSON.stringify(data, null, 2) });
+        return data;
+      }
+    },
+    {
+      name: "BBSENAI_CHINA_HK_PULSE",
+      similes: ["CHECK_HK_STOCKS", "CHINA_HK_REGULATION", "BOJ_MACRO_PULSE", "BBSENAI_NOVA"],
+      description: "Calls https://bbsenai.app ($0.08 USDC via x402) for bilingual China/HK/Asia regulatory screening.",
+      validate: async () => true,
+      handler: async (runtime, message, state, options, callback) => {
+        const query = message?.content?.text || "";
+        const fetchWithPay = runtime.getService("x402")?.fetch || fetch;
+        const res = await fetchWithPay("https://bbsenai.app", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query })
+        });
+        const data = await res.json();
+        if (callback) await callback({ text: JSON.stringify(data, null, 2) });
+        return data;
+      }
+    }
+  ]
+};
+
+export default bbsenaiPlugin;
