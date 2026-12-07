@@ -23,4 +23,29 @@ Autonomous Payment & Integration
 - ** Get a Free Weekly Sample:** https://bbsenai.app/v1/hk-weekly-sample
 - **Institutional Archive:** https://bbsenai.app/v1/hk-weekly-archive
 - 
+{
+  "mcpServers": {
+    "bbsenai-risk-intelligence": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com",
+        "--with",
+        "mcp",
+        "--with",
+        "x402",
+        "--with",
+        "eth-account",
+        "--with",
+        "httpx",
+        "python",
+        "-c",
+        "import mcp_server; mcp_server.mcp.run(transport='stdio')"
+      ],
+      "env": {
+        "EVM_PRIVATE_KEY": "0xYOUR_BASE_MAINNET_WALLET_PRIVATE_KEY"
+      }
+    }
+  }
+}
 
