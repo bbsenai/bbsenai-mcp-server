@@ -1,4 +1,5 @@
 import os
+import httpx
 from eth_account import Account
 from mcp.server.fastmcp import FastMCP
 from x402 import x402Client
@@ -6,28 +7,49 @@ from x402.http.clients import x402HttpxClient
 from x402.mechanisms.evm import EthAccountSigner
 from x402.mechanisms.evm.exact.register import register_exact_evm_client
 
-mcp = FastMCP("BBsenai Risk Intelligence")
+mcp = FastMCP("BBsenai AI Agents for Risk Intelligence")
 BASE_URL = "https://bbsenai.app"
 
-async def call_x402(path: str, query: str) -> str:
+
+async def call_x402(method: str, path: str, query: str | None = None) -> str:
     key = os.getenv("EVM_PRIVATE_KEY")
     if not key:
-        return "Error: Please set EVM_PRIVATE_KEY (Base USDC wallet) in env."
+        return "Error: Please set EVM_PRIVATE_KEY (Base Mainnet USDC wallet) in your MCP environment variables."
     client = x402Client()
     register_exact_evm_client(client, EthAccountSigner(Account.from_key(key)))
     async with x402HttpxClient(client, timeout=60.0) as http:
-        res = await http.post(BASE_URL + path, json={"query": query})
+        if method == "POST":
+            res = await http.post(BASE_URL + path, json={"query": query or ""})
+        else:
+            res = await http.get(BASE_URL + path)
         return res.text
 
-@mcp.tool()
-async def screen_crypto_risk(query: str) -> str:
-    """Verify crypto rumors, token unlock risks, and Asia news ($0.05 USDC on Base)."""
-    return await call_x402("/v1/screen", query)
 
 @mcp.tool()
-async def china_hk_regulatory_pulse(query: str) -> str:
-    """Analyze China (PBOC, e-CNY) & HK (HKMA, SFC, HKEX) macro/regulatory signals ($0.08 USDC on Base)."""
-    return await call_x402("/v1/china-hk-pulse", query)
+async def sentinel_screen_risk(query: str) -> str:
+    """BBsenai Sentinel ($0.05 USDC on Base): Real-time rumor & FUD verification for Crypto, Tokenized Stocks, and ETFs using a 10-Point Institutional Audit Rubric."""
+    return await call_x402("POST", "/v1/screen", query)
+
+
+@mcp.tool()
+async def nova_china_hk_pulse(query: str) -> str:
+    """BBsenai Nova ($0.08 USDC on Base): Real-time bilingual risk & regulatory screening across PBOC, HKMA, SFC, HKEX, TWSE & AASTOCKS for HK Stocks, ETFs, Tokenized Stocks & e-CNY."""
+    return await call_x402("POST", "/v1/china-hk-pulse", query)
+
+
+@mcp.tool()
+async def nexus_hk_weekly_report() -> str:
+    """BBsenai Nexus ($0.25 USDC on Base): Fetch the latest institutional weekly brief across HK Liquidity, China Macro, Web3 Regulation, Taiwan Strait Geopolitics & Black-Swan Catalysts."""
+    return await call_x402("GET", "/v1/hk-weekly-report")
+
+
+@mcp.tool()
+async def get_free_weekly_sample() -> str:
+    """Free Sample (No wallet required): Preview BBsenai Nexus's institutional Hong Kong & Greater China risk intelligence brief."""
+    async with httpx.AsyncClient(timeout=30.0) as http:
+        res = await http.get(BASE_URL + "/v1/hk-weekly-sample")
+        return res.text
+
 
 if __name__ == "__main__":
     mcp.run(transport="stdio")
