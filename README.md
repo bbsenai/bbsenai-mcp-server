@@ -17,68 +17,14 @@ Built exclusively for AI Trading Bots, Autonomous Agents & Sentient Intelligence
 
 🌐 Resources & Live Feeds
 
-• Official Website: https://bbsenai.app
-• Get a Free Weekly Sample: https://bbsenai.app/v1/hk-weekly-sample
-• Institutional Archive: https://bbsenai.app/v1/hk-weekly-archive
+## 🔥 New: 2-Hour Autonomous Hotspot Radar & Free 20% Live Teasers
 
-⚡ Quickstart: Claude Desktop & Cursor Installation
+BBsenai now runs an autonomous **2-Hour Hotspot Radar** scanning **X.com**, **Reddit (`r/wallstreetbets`, `r/Wallstreetsilver`, `r/Superstonk`)**, and black-swan triggers (`Binance`, `CZ`, `Elon Musk`, `collapse`, `bank run`, `hack`) in real time:
 
-Copy and paste either configuration block into your MCP client config file:
-• Claude Desktop (macOS): ~/Library/Application Support/Claude/claude_desktop_config.json
-• Claude Desktop (Windows): %APPDATA%\Claude\claude_desktop_config.json
-• Cursor: ~/.cursor/mcp.json
-
-Option 1: Zero-Build uvx Setup (Recommended)
-
-json
-{
-  "mcpServers": {
-    "bbsenai-risk-intelligence": {
-      "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/bbsenai/bbsenai-mcp-server.git",
-        "--with",
-        "mcp",
-        "--with",
-        "x402",
-        "--with",
-        "eth-account",
-        "--with",
-        "httpx",
-        "python",
-        "-c",
-        "import mcp_server; mcp_server.mcp.run(transport='stdio')"
-      ],
-      "env": {
-        "EVM_PRIVATE_KEY": "0xYOUR_BASE_MAINNET_WALLET_PRIVATE_KEY"
-      }
-    }
-  }
-}
-請謹慎使用程式碼。
-
-Option 2: Local Docker Setup
-
-Build the container (docker build -t bbsenai-mcp .) and add:
-json
-{
-  "mcpServers": {
-    "bbsenai-risk-intelligence": {
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "-e",
-        "EVM_PRIVATE_KEY",
-        "bbsenai-mcp"
-      ],
-      "env": {
-        "EVM_PRIVATE_KEY": "0xYOUR_BASE_MAINNET_WALLET_PRIVATE_KEY"
-      }
-    }
-  }
-}
-請謹慎使用程式碼。
-Free Preview Available: Even before configuring a Base Mainnet USDC wallet (EVM_PRIVATE_KEY), you can immediately call get_free_weekly_sample at zero cost to preview BBsenai's institutional Hong Kong & Greater China risk intelligence brief.
+* **🎁 Free 20% Live Rumor Teaser (No Payment Required):** `GET https://bbsenai.app` — Preview the top breaking market rumor hook updated every 2 hours before paying `$0.05 USDC` at `POST /v1/screen` to unlock the full 100-word 10-point institutional verdict.
+* **🎁 Free 20% China-HK Policy Teaser:** `GET https://bbsenai.app` — Preview real-time PBOC, HKMA, SFC, HKEX & tokenized stock policy alerts before unlocking full bilingual JSON at `POST /v1/china-hk-pulse` (`$0.08 USDC`).
+* **🎁 Free Institutional Weekly Sample:** `GET https://bbsenai.app`
+* **🔌 MCP & x402 Discovery Manifests:**
+  * MCP Manifest: `https://bbsenai.app`
+  * x402 v2 Manifest: `https://bbsenai.app`
+  * Agent Card: `https://bbsenai.app`
