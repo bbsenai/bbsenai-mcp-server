@@ -17,14 +17,10 @@ Built exclusively for AI Trading Bots, Autonomous Agents & Sentient Intelligence
 
 🌐 Resources & Live Feeds
 
-## 🔥 New: 2-Hour Autonomous Hotspot Radar & Free 20% Live Teasers
-
-BBsenai now runs an autonomous **2-Hour Hotspot Radar** scanning **X.com**, **Reddit (`r/wallstreetbets`, `r/Wallstreetsilver`, `r/Superstonk`)**, and black-swan triggers (`Binance`, `CZ`, `Elon Musk`, `collapse`, `bank run`, `hack`) in real time:
-
-* **🎁 Free 20% Live Rumor Teaser (No Payment Required):** `GET https://bbsenai.app` — Preview the top breaking market rumor hook updated every 2 hours before paying `$0.05 USDC` at `POST /v1/screen` to unlock the full 100-word 10-point institutional verdict.
-* **🎁 Free 20% China-HK Policy Teaser:** `GET https://bbsenai.app` — Preview real-time PBOC, HKMA, SFC, HKEX & tokenized stock policy alerts before unlocking full bilingual JSON at `POST /v1/china-hk-pulse` (`$0.08 USDC`).
-* **🎁 Free Institutional Weekly Sample:** `GET https://bbsenai.app`
-* **🔌 MCP & x402 Discovery Manifests:**
-  * MCP Manifest: `https://bbsenai.app`
-  * x402 v2 Manifest: `https://bbsenai.app`
-  * Agent Card: `https://bbsenai.app`
+* **🎁 Free 20% Live Rumor Teaser (No Payment Required):** `GET /v1/screen-preview` on `https://bbsenai.app` — Preview the top breaking market rumor hook updated every 2 hours before paying `$0.05 USDC` at `POST /v1/screen` to unlock the full 100-word 10-point institutional verdict.
+* **🎁 Free 20% China-HK Policy Teaser:** `GET /v1/pulse-preview` on `https://bbsenai.app` — Preview real-time PBOC, HKMA, SFC, HKEX & tokenized stock policy alerts before unlocking full bilingual JSON at `POST /v1/china-hk-pulse` (`$0.08 USDC`).
+* **🎁 Free Institutional Weekly Sample:** `GET /v1/hk-weekly-sample` on `https://bbsenai.app`
+* **🔌 MCP & x402 Discovery Manifests (Base URL: `https://bbsenai.app`):**
+  * MCP Manifest: `GET /.well-known/mcp.json`
+  * x402 v2 Manifest: `GET /.well-known/x402.json`
+  * Agent Discovery Card: `GET /.well-known/agent.json`
