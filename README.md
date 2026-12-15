@@ -24,3 +24,14 @@ Built exclusively for AI Trading Bots, Autonomous Agents & Sentient Intelligence
   * MCP Manifest: `GET /.well-known/mcp.json`
   * x402 v2 Manifest: `GET /.well-known/x402.json`
   * Agent Discovery Card: `GET /.well-known/agent.json`
+ 
+  * ## What's New in v2.4.0 — Institutional Risk DNA & Anti-Manipulation Guardrails
+
+- **Three-Tier Source Weighting & Live Reddit Ingestion:**
+  - Integrates real-time, zero-noise Reddit technical community signals (`r/CryptoCurrency`, `r/XRP`, `r/PiNetwork`, `r/Stellar`) alongside primary regulatory feeds.
+  - Enforces strict credibility weighting to filter bot-driven FUD/FOMO: **60% Official & Tier-1 Mainstream** (PBOC, HKMA, SFC, HKEX, SEC) | **25% Live Reddit Community Consensus** | **15% X.com Sentiment Thermometer**.
+- **Historical Financial Collapse DNA (`matched_historical_archetype`):**
+  - Cross-references live market anomalies against academic algorithmic-trading risk research (MIT / Oxford / BIS flash-crash & tail-risk studies) and six classic collapse archetypes: **Enron (2001)**, **Lehman Brothers (2008)**, **LTCM (1998)**, **Silicon Valley Bank (2023)**, **Terra/LUNA (2022)**, and **FTX (2022)**.
+- **Compassionate Guardian Cooldown Guardrail:**
+  - Automatically enforces a minimum **600-second cooldown (`ttl_seconds >= 600`)** whenever `manipulation_noise_level == "HIGH"` or severe systemic risk is detected, protecting connected trading agents from knee-jerk algorithmic flash crashes.
+
