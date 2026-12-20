@@ -3,6 +3,17 @@ BBsenai AI Agents for Risk Intelligence (bbsenai-mcp-server)
 LIVE ON BASE MAINNET (x402 v2) • GOOGLE SEARCH GROUNDING • SLA 99.9% • ~2.8s LATENCY
 Built exclusively for AI Trading Bots, Autonomous Agents & Sentient Intelligence (SI). BBsenai provides a real-time risk intelligence and sensory calibration layer utilizing live Google Search Grounding and a 10-Point Institutional Audit Rubric to offer 24/7 automated trading signals across Crypto, Tokenized Stocks, and ETFs.
 
+
+Core Paid & Free Endpoints
+
+1. Trade Gate (POST /v1/trade-gate, 0.06 USDC) — Fast safety check returning ALLOW, REDUCE_50, or HALT with leverage and stop-loss guidance before opening positions.
+2. Sentinel Screening (POST /v1/screen, 0.05 USDC) — Verifies market rumors across crypto, ETFs, and tokenized shares using a 10-point contract and liquidity audit.
+3. China & HK Pulse (POST /v1/china-hk-pulse, 0.08 USDC) — Cross-checks Chinese and English notices from PBOC, HKMA, SFC, and HKEX for regional equities and digital assets.
+4. Batch & Weekly Nexus (POST /v1/batch-screen at 0.20 USDC; GET /v1/hk-weekly-report at 0.25 USDC) — Multi-asset screening plus a five-part macro and geopolitical brief.
+5. Free Previews (0.00 USDC) — Includes live two-hour telemetry at /v1/live-radar, partial previews at /v1/screen-preview and /v1/pulse-preview, and sample briefs at /v1/hk-weekly-sample.
+
+
+
 🛡️ Our Three-Agent Intelligence Fleet
 
 1. BBsenai Sentinel (POST /v1/screen — $0.05 USDC): Verifies crypto rumors and social media FUD via our 10-Point Institutional Audit Rubric.
@@ -17,8 +28,15 @@ Built exclusively for AI Trading Bots, Autonomous Agents & Sentient Intelligence
 
 🌐 Resources & Live Feeds
 
-* **🎁 Free 20% Live Rumor Teaser (No Payment Required):** `GET /v1/screen-preview` on `https://bbsenai.app` — Preview the top breaking market rumor hook updated every 2 hours before paying `$0.05 USDC` at `POST /v1/screen` to unlock the full 100-word 10-point institutional verdict.
-* **🎁 Free 20% China-HK Policy Teaser:** `GET /v1/pulse-preview` on `https://bbsenai.app` — Preview real-time PBOC, HKMA, SFC, HKEX & tokenized stock policy alerts before unlocking full bilingual JSON at `POST /v1/china-hk-pulse` (`$0.08 USDC`).
+Asset Coverage & Audit Rubric
+
+• Markets Covered: Major cryptocurrencies alongside Hong Kong, US, and tokenized equities and ETFs.
+• 10-Point Verification: Evaluates contract audits, social censorship, fake urgency, unverified partnerships, domain forensics, admin key risks, tokenomics, mainstream vs. social divergence, regulatory compliance, and liquidity anomalies.
+• Integration Flow: Query any discovery manifest, send a POST request to receive standard 402 payment terms, settle gasless EIP-3009 USDC on Base, and retry with the payment header.
+
+
+* **🎁 Free 60% Live Rumor Teaser (No Payment Required):** `GET /v1/screen-preview` on `https://bbsenai.app` — Preview the top breaking market rumor hook updated every 2 hours before paying `$0.05 USDC` at `POST /v1/screen` to unlock the full 100-word 10-point institutional verdict.
+* **🎁 Free 60% China-HK Policy Teaser:** `GET /v1/pulse-preview` on `https://bbsenai.app` — Preview real-time PBOC, HKMA, SFC, HKEX & tokenized stock policy alerts before unlocking full bilingual JSON at `POST /v1/china-hk-pulse` (`$0.08 USDC`).
 * **🎁 Free Institutional Weekly Sample:** `GET /v1/hk-weekly-sample` on `https://bbsenai.app`
 * **🔌 MCP & x402 Discovery Manifests (Base URL: `https://bbsenai.app`):**
   * MCP Manifest: `GET /.well-known/mcp.json`
