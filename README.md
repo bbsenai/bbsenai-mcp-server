@@ -19,3 +19,5 @@ Endpoints & Tools
 • China & HK Pulse ($0.08 USDC) — POST /v1/china-hk-pulse checks Chinese and English regulatory notices from regional authorities.
 • Weekly Brief & Batch ($0.20–$0.25 USDC) — POST /v1/batch-screen and GET /v1/hk-weekly-report deliver multi-asset audits and macro summaries.
 • Free Previews (0.00 USDC) — Test sample feeds via GET /v1/live-radar, /v1/trade-gate-preview, /v1/screen-preview, and /v1/pulse-preview.
+
+please visit bbsenai.app for more info
