@@ -14,6 +14,8 @@ Setup & Usage
 
 Endpoints & Tools
 
+- **Pre-Trade Circuit Breaker (`trade_gate`)** — **🎁 3 Free Trial Calls/Day** (zero wallet setup required for testing), then **$0.06 USDC/call** on Base Mainnet (`x402 v2`). Returns deterministic `ALLOW`, `REDUCE_50`, or `HALT` signals.
+
 • Trade Gate ($0.06 USDC) — POST /v1/trade-gate returns a quick safety decision (ALLOW, REDUCE_50, or HALT) with safe leverage limits before opening trades.
 • Risk Screen ($0.05 USDC) — POST /v1/screen audits social rumors and contract risks across crypto, ETFs, and tokenized shares.
 • China & HK Pulse ($0.08 USDC) — POST /v1/china-hk-pulse checks Chinese and English regulatory notices from regional authorities.
