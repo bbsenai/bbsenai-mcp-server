@@ -1,5 +1,5 @@
 
-BBsenai Risk Intelligence v2.8.0 (x402 v2 & MCP Server)
+BBsenai Risk Intelligence v2.9.0 (x402 v2 & MCP Server)
 
 Real-time pre-trade circuit breaker, rumor/FUD detection, and bilingual Asia regulatory intelligence for automated trading agents, settled per request in USDC on Base Mainnet (eip155:8453) via the x402 v2 protocol.
 • Live Portal: https://bbsenai.app
